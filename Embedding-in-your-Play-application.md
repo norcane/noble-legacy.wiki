@@ -1,4 +1,3 @@
-# Embedding in your Play application
 Embedding *Noble* into an existing *Play* application should be pretty easy and straightforward
 using the following steps. This tutorial expects you to use the default *Git* blog post storage and
 *Markdown* blog post format support.
@@ -90,8 +89,10 @@ using the following steps. This tutorial expects you to use the default *Git* bl
    │       │   └── john-smith.jpg
    │       └── bluebox.png
    ├── _config.yml                        ## main blog configuration file
-   └── _posts                             ## directory that contains all blog posts
-       └── 2016-07-27-test-blog-post.md
+   ├── _posts                             ## directory that contains all blog posts
+   │    └── 2016-07-27-test-blog-post.md  
+   ├── _pages                             ## directors that contains static pages
+        └── static-page-example.md
    ```
 
 5. **Prepare the *Git* repository II. - blog configuration file**
