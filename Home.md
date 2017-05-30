@@ -6,4 +6,5 @@ Welcome to the *noble* official documentation wiki. This documentation will guid
 
 ### Quick Start
 1. [[Embedding in your Play application]]
-1. [[Configuring noble - application.conf]]
+1. [[Configuring noble ‐ application.conf]]
+1. [[Configuring blog ‐ _config.yml]]
