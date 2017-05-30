@@ -1,6 +1,6 @@
-Each *noble* powered blog is configured using two configuration files, `application.conf` and `_config.yml`. This chapter describes the former one, which is used to configure the *noble* itself, i.e. specifying which blogs are there, where is their storage, what type of storage they use, etc.
+Each *noble* installation is configured via two different mechanisms. The *noble* itself is configured using the configuration keys placed in the standard *Play's* `application.conf` file. However, configuration of blog itself is stored in *blog storage* specific format. For example the bundled *Git blog storage* uses the *YAML* file `_config.yml`, stored in the root of the *Git* repository. It may appear confusing, but imagine some *blog storage* implementation that uses database instead of *Git*. In that case, it would be more natural to have the blog configuration stored in some database table, rather than in file. If you use the bundled *Git blog storage* implementation, see the [[Git blog storage]] chapter for details about configuring your blog.
 
-*Noble* itself is configured in the same way as any *Play* application, i.e. using the `application.conf` file. This configuration file uses the [Typesafe Config][typesafe-config] mechanism, please see the link first if you aren't familiar with it.
+As mentioned above, *Noble* itself is configured in the same way as any *Play* application, i.e. using the `application.conf` file. This configuration file uses the [Typesafe Config][typesafe-config] mechanism, please see the link first if you aren't familiar with it.
 
 ## Example configuration
 
