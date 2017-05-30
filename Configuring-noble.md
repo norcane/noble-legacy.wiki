@@ -64,7 +64,7 @@ Key | Required | Description
 `<name>.path` | yes | The path of the blog relative to the *noble* root context. E.g. if you set the path of *NobleRouter* in `routes` file to `/blog` and `path` to `minimal`, your blog will be served at `/blog/minimal` URI.
 `<name>.reloadToken` | no | Unique token used to authorize blog reloading request. For more details about this feature, see the [[Exposed endpoints]] chapter.
 `<name>.storage` | yes | This configuration block describes the storage, from which blog content is served.
-`<name>.storage.type` | yes | Specifies the unique name of the *blog storage* type used. The bundled *Git* storage uses the `git` type. See the [[Adding custom blog storage]] chapter for more details.
+`<name>.storage.type` | yes | Specifies the unique name of the *blog storage* type used. The bundled *Git* storage uses the `git` type. See the [[Implementing custom blog storage]] chapter for more details.
 `<name>.storage.config` | yes | Represents configuration block, specific for selected *blog storage*. For options available for the bundled *Git* storage, see the [[Git blog storage]] chapter.
 
 
