@@ -4,8 +4,12 @@ using the following steps. This tutorial expects you to use the default *Git* bl
 
 1. **Add the *Noble* dependency into your *Play* SBT project**
    
-   > This step cannot be performed at this moment, because *Noble* has not been released yet. We're
-     working hard to publish it as soon as possible. Sorry for inconvenience.
+   ```
+   resolvers += Resolver.bintrayRepo("norcane", "noble")
+   libraryDependencies ++= Seq(
+     "com.norcane.noble" %% "noble" % "<version>"
+   )
+   ```
      
 2. **Add a route to *Noble* router into your *routes* file**
 
