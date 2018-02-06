@@ -1,0 +1,8 @@
+In general, *blog theme* in norcane represents the graphical appearance of your blog frontend. It usually consists of *HTML* templates, *CSS* stylesheets and images. By default, noble comes bundled with the *Humane* theme, minimal, responsive blog theme you can use out of the box. If you are interested in building own blog theme, see the [[Implementing custom blog theme]] chapter.
+
+<p align="center"><img src ="http://static.norcane.cz/noble/humane-preview.jpg" width="800" /></p>
+
+## How to use the Humane theme in your blog?
+You can set different blog theme for each individual blog running within the *noble*. For the particular blog, the blog theme is configured in the *blog configuration*. This configuration may vary depending on the used *blog storage*. If you're using the default [[Git blog storage]] implementation, then the blog theme is set in the `_config.yml` file, using the key `theme` with value `humane`. For more details, see the [[Git blog storage]] chapter.
+
+Depending on the theme used, different themes may require some additional configuration keys to be set in the *blog configuration*. For example, the *Humane* theme shows details about blog post author in the right column. If you want the *Humane* to put link to see more details about author on separate *static page*, you must set the `authors.<author_name>.about-page` key, where the value is the name of the static page.
